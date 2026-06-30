@@ -1,0 +1,2 @@
+Follow up on John Smith (john.smith@work.com). He demonstrated depth in Python and AWS during the screening.
+Also reviewed Alice Johnson (alice.j@cloud.io). Her backup number is 1555888222. She brings extensive experience in Docker and TypeScript.
